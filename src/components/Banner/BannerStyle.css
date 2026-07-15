@@ -1,0 +1,87 @@
+.banner-container{
+    scroll-margin-top: 260px;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.banner{
+    display: flex;
+    width: 100%;
+    padding: 1rem;
+    align-items: flex-start;
+    gap: 0.5rem;
+
+    border-radius: var(--rad-half);
+
+    font-family: var(--font-component);
+    font-size: var(--caption);
+    font-weight: var(--fw-regular);
+}
+
+.banner img {
+    width: 1.5em;
+}
+
+.banner .text-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+}
+
+/* BANNER BG COLOR */
+.banner-green{
+    background-color: var(--banner-bg-green);
+}
+
+.banner-yellow{
+    background-color: var(--banner-bg-yellow);
+}
+
+.banner-red{
+    background-color: var(--banner-bg-red);
+}
+
+.banner-blue{
+    background-color: var(--banner-bg-blue);
+}
+
+/* BANNER TITLE */
+.banner-green .ban-title {
+    font-weight: var(--fw-medium);
+    color: var(--banner-title-green);
+}
+
+.banner-yellow .ban-title {
+    font-weight: var(--fw-medium);
+    color: var(--banner-title-yellow);
+}
+
+.banner-red .ban-title {
+    font-weight: var(--fw-medium);
+    color: var(--banner-title-red);
+}
+
+.banner-blue .ban-title {
+    font-weight: var(--fw-medium);
+    color: var(--banner-title-blue);
+}
+
+/* BANNER DESCRIPTION */
+
+.banner-green .ban-desc {
+    color: var(--banner-desc-green);
+}
+
+.banner-yellow .ban-desc {
+    color: var(--banner-desc-yellow);
+}
+
+.banner-red .ban-desc {
+    color: var(--banner-desc-red);
+}
+
+.banner-blue .ban-desc {
+    color: var(--banner-desc-blue);
+}

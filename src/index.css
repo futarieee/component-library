@@ -1,0 +1,148 @@
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  background-image: url('src/assets/BG-homepage-Component_Library.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+main{
+  max-width: 1440px;
+  margin: 0 auto 4rem auto;
+  padding: 0 2.5rem;
+  padding-top: var(--header-height);
+
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+h1,h2,h3,h4,p{
+  margin: 0;
+}
+
+a {
+  margin: 0;
+}
+
+button,
+.button {
+  color: white;
+  background-color: black;
+
+  padding: 0.5rem 0.9375rem 0.6875rem;
+  border-radius: var(--rad-full);
+  border: none;
+  
+  font-family: var(--font-page);
+  font-weight: var(--fw-medium);
+  font-size: var(--caption);
+  text-transform: uppercase;
+  text-decoration: none;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+button:hover,
+.button:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 767px){
+  main{
+    padding: 0 1.5rem;
+    padding-top: var(--header-height);
+  }
+
+  button,
+  .button {
+    font-weight: var(--fw-medium);
+    font-size: var(--caption);
+
+    gap: 0.25rem;
+  }
+}
+
+/* ROOT */
+:root {
+  --header-height: 100px;
+
+  --font-page: "Intel One Mono", sans-serif;
+  --font-component: "Inter", monospace;
+
+  /* FONT SIZE */
+  --heading: 2.5rem;
+  --subheading: 1.5rem;
+  
+  --leading: 1.125rem;
+  --base: 1rem;
+
+  --caption: 0.875rem;
+  --overline: 0.75rem;
+
+  /* FONT WEIGHT */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  /* RADIUS */
+  --rad-half: 5px;
+  --rad-medium: 10px;
+  --rad-full: 9999px;
+
+  /* ICON */
+  --ico-s: 0.75em;
+  --ico-m: 1em;
+  --ico-l: 1.5em;
+  --ico-xl: 2em;
+
+  /* BADGE COLORS */
+  --badge-bg-gray: #F3F4F6 ;
+  --badge-bg-red: #FEE2E2 ;
+  --badge-bg-yellow: #FEF3C7 ;
+  --badge-bg-green: #D1FAE5 ;
+  --badge-bg-blue: #DBEAFE ;
+  --badge-bg-violet: #E0E7FF ;
+  --badge-bg-purple: #EDE9FE ;
+  --badge-bg-pink: #FCE7F3 ;
+
+  --badge-text-gray: #1F2937 ;
+  --badge-text-red: #991B1B ;
+  --badge-text-yellow: #92400E ;
+  --badge-text-green: #065F46 ;
+  --badge-text-blue: #1E40AF ;
+  --badge-text-violet: #3730A3 ;
+  --badge-text-purple: #5B21B6 ;
+  --badge-text-pink: #9D174D ;
+
+  /* BANNERS COLORS */
+  --banner-bg-green: #ECFDF5 ;
+  --banner-bg-yellow: #FFFBEB ;
+  --banner-bg-red: #FEF2F2 ;
+  --banner-bg-blue: #EFF6FF ;
+
+  --banner-title-green: #065F46 ;
+  --banner-title-yellow: #92400E ;
+  --banner-title-red: #92400E ;
+  --banner-title-blue: #1E40AF ;
+
+  --banner-desc-green: #047857 ;
+  --banner-desc-yellow: #B45309 ;
+  --banner-desc-red: #B45309 ;
+  --banner-desc-blue: #1C51B9 ;
+}
